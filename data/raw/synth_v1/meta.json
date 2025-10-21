@@ -1,0 +1,95 @@
+{
+  "config": {
+    "num_episodes": 10,
+    "horizon": 200,
+    "initial_n": 20,
+    "radius": 0.25,
+    "motion_sigma": 0.01,
+    "p_arrival": 0.1,
+    "p_remove": 0.05,
+    "out_dir": "data/raw/synth_v1",
+    "seed": 123
+  },
+  "episodes": [
+    {
+      "episode": 0,
+      "avg_nodes": 4.6318407960199,
+      "avg_edges": 2.6965174129353233,
+      "final_nodes": 0,
+      "final_edges": 0,
+      "path": "c:\\Users\\Ratan.Bunkar\\Learning\\general\\rl_for_co\\frequency_allocation_rl\\data/raw/synth_v1\\episode_0000.npz"
+    },
+    {
+      "episode": 1,
+      "avg_nodes": 4.069651741293533,
+      "avg_edges": 1.7761194029850746,
+      "final_nodes": 2,
+      "final_edges": 0,
+      "path": "c:\\Users\\Ratan.Bunkar\\Learning\\general\\rl_for_co\\frequency_allocation_rl\\data/raw/synth_v1\\episode_0001.npz"
+    },
+    {
+      "episode": 2,
+      "avg_nodes": 4.039800995024875,
+      "avg_edges": 2.144278606965174,
+      "final_nodes": 2,
+      "final_edges": 0,
+      "path": "c:\\Users\\Ratan.Bunkar\\Learning\\general\\rl_for_co\\frequency_allocation_rl\\data/raw/synth_v1\\episode_0002.npz"
+    },
+    {
+      "episode": 3,
+      "avg_nodes": 5.134328358208955,
+      "avg_edges": 3.2786069651741294,
+      "final_nodes": 3,
+      "final_edges": 1,
+      "path": "c:\\Users\\Ratan.Bunkar\\Learning\\general\\rl_for_co\\frequency_allocation_rl\\data/raw/synth_v1\\episode_0003.npz"
+    },
+    {
+      "episode": 4,
+      "avg_nodes": 4.960199004975125,
+      "avg_edges": 3.36318407960199,
+      "final_nodes": 3,
+      "final_edges": 1,
+      "path": "c:\\Users\\Ratan.Bunkar\\Learning\\general\\rl_for_co\\frequency_allocation_rl\\data/raw/synth_v1\\episode_0004.npz"
+    },
+    {
+      "episode": 5,
+      "avg_nodes": 5.08457711442786,
+      "avg_edges": 2.45771144278607,
+      "final_nodes": 1,
+      "final_edges": 0,
+      "path": "c:\\Users\\Ratan.Bunkar\\Learning\\general\\rl_for_co\\frequency_allocation_rl\\data/raw/synth_v1\\episode_0005.npz"
+    },
+    {
+      "episode": 6,
+      "avg_nodes": 4.522388059701493,
+      "avg_edges": 2.517412935323383,
+      "final_nodes": 1,
+      "final_edges": 0,
+      "path": "c:\\Users\\Ratan.Bunkar\\Learning\\general\\rl_for_co\\frequency_allocation_rl\\data/raw/synth_v1\\episode_0006.npz"
+    },
+    {
+      "episode": 7,
+      "avg_nodes": 5.308457711442786,
+      "avg_edges": 4.582089552238806,
+      "final_nodes": 4,
+      "final_edges": 0,
+      "path": "c:\\Users\\Ratan.Bunkar\\Learning\\general\\rl_for_co\\frequency_allocation_rl\\data/raw/synth_v1\\episode_0007.npz"
+    },
+    {
+      "episode": 8,
+      "avg_nodes": 5.074626865671642,
+      "avg_edges": 3.2935323383084576,
+      "final_nodes": 3,
+      "final_edges": 0,
+      "path": "c:\\Users\\Ratan.Bunkar\\Learning\\general\\rl_for_co\\frequency_allocation_rl\\data/raw/synth_v1\\episode_0008.npz"
+    },
+    {
+      "episode": 9,
+      "avg_nodes": 4.1840796019900495,
+      "avg_edges": 2.1144278606965172,
+      "final_nodes": 5,
+      "final_edges": 0,
+      "path": "c:\\Users\\Ratan.Bunkar\\Learning\\general\\rl_for_co\\frequency_allocation_rl\\data/raw/synth_v1\\episode_0009.npz"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+name: tgnn-rl
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch>=2.2
+  - pytorch-cuda=12.1
+  - black
+  - ruff
+  - pytest
+  - mypy
+  - pip
+  - pip:
+      # Optional pip installs to run after activating the environment:
+      #   pip install -e .
+      #   pip install ".[dev]"
+      #   pip install ".[geom]"  # requires PyTorch Geometric wheels
+      #   pip install ".[rl]"
+      # PyTorch Geometric wheels (choose the wheel that matches your system):
+      #   pip install torch-geometric torch-scatter torch-sparse \
+      #       -f https://data.pyg.org/whl/torch-<TORCH_VERSION>+cu121.html
+      #   pip install torch-geometric torch-scatter torch-sparse \
+      #       -f https://data.pyg.org/whl/torch-<TORCH_VERSION>+cpu.html
+      []
