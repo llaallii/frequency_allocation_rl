@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # tgnn-rl
 
 Temporal graph neural network research environment focused on reinforcement learning workflows.
@@ -61,3 +62,6 @@ ruff check .
 ruff check --fix .
 black src tests
 ```
+=======
+# frequency_allocation_rl
+>>>>>>> ce7f902839ae80d75e1ab9de2e111eebfabede91
